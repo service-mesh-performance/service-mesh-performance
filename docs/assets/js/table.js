@@ -130,7 +130,7 @@ fetch(`https://cloud.meshery.io/api/performance/smp/profiles/${profileId}/result
         content += `
             <tr>
                 <th scope="row">${i+1}</th>
-                <td>  <a href="${location.origin}${withBasePath('/dashboard/performance/individual')}#${profileId}#${i}">${data.results[i].name}</a></td>
+                <td>  <a href="${location.origin}${withBasePath('/dashboard/performance/individual')}#${profileId}#${i}#${currentPage}">${data.results[i].name}</a></td>
                 <td>${data.results[i].runner_results.URL}</td>
                 <td>${data.results[i].updated_at}</td>
                 <td>${data.results[i].mesh}</td>
