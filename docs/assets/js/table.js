@@ -114,7 +114,7 @@ fetch(`https://cloud.meshery.io/api/performance/smp/profiles/${profileId}/result
              </thead>
              <tbody id="table-body">
     `
-    if(data.total_count==0){
+    if(data.totalCount==0){
       content+=`
           <tr>
             <td colspan=5 style="text-align:center; font-size:25px">No results to show</td>
@@ -131,14 +131,14 @@ fetch(`https://cloud.meshery.io/api/performance/smp/profiles/${profileId}/result
             <tr>
                 <th scope="row">${i+1}</th>
                 <td>  <a href="${location.origin}${withBasePath('/dashboard/performance/individual')}#${profileId}#${i}">${data.results[i].name}</a></td>
-                <td>${data.results[i].runner_results.URL}</td>
-                <td>${data.results[i].updated_at}</td>
+                <td>${data.results[i].runnerResults.URL}</td>
+                <td>${data.results[i].updatedAt}</td>
                 <td>${data.results[i].mesh}</td>
             </tr>
         `
     }
 
-    let numberOfPages = Math.ceil(data.total_count/10);
+    let numberOfPages = Math.ceil(data.totalCount/10);
 
     document.getElementById('paginations').innerHTML = createPagination(numberOfPages, currentPage, profileId);
 
