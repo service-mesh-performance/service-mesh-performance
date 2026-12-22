@@ -127,13 +127,13 @@ fetch(`https://cloud.meshery.io/api/performance/smp/profiles?page=${currentPage-
       let servMesh = profileNameArray[0]== 'osm'? 'OSM': profileNameArray[0][0].toUpperCase()+profileNameArray[0].slice(1);
       let testType = profileNameArray[2][0].toUpperCase()+profileNameArray[2].slice(1);
       let loadGen = profileNameArray[1]=='wrk2'?'WRK2':profileNameArray[1][0].toUpperCase()+profileNameArray[1].slice(1)
-      let createdDate = new Date(data.profiles[i].created_at)
-      let lastRun = new Date(data.profiles[i].last_run)
+      let createdDate = new Date(data.profiles[i].createdAt)
+      let lastRun = new Date(data.profiles[i].lastRun)
 
       // Istio Load Test with Forito
       title = ` ${servMesh} ${testType} Test with ${loadGen} `
         let display;
-        if(data.profiles[i].total_results){
+        if(data.profiles[i].totalResults){
           display = "block";
           total_item = total_item+1;
           perfoProfileNo = perfoProfileNo+1;
@@ -194,13 +194,13 @@ fetch(`https://cloud.meshery.io/api/performance/smp/profiles?page=${currentPage-
       let servMesh = profileNameArray[0]== 'osm'? 'OSM': profileNameArray[0][0].toUpperCase()+profileNameArray[0].slice(1);
       let testType = profileNameArray[2][0].toUpperCase()+profileNameArray[2].slice(1);
       let loadGen = profileNameArray[1]=='wrk2'?'WRK2':profileNameArray[1][0].toUpperCase()+profileNameArray[1].slice(1)
-      let createdDate = new Date(data.profiles[i].created_at)
-      let lastRun = new Date(data.profiles[i].last_run)
+      let createdDate = new Date(data.profiles[i].createdAt)
+      let lastRun = new Date(data.profiles[i].lastRun)
 
       // Istio Load Test with Forito
       title = ` ${servMesh} ${testType} Test with ${loadGen} `
         let display;
-        if(data.profiles[i].total_results){
+        if(data.profiles[i].totalResults){
           display = "block";
           total_item = total_item+1;
           perfoProfileNo = perfoProfileNo+1;

@@ -68,7 +68,7 @@ function myRound(v, digits = 2) {
           key: "URL",
           value:
             (rawdata
-              ? rawdata.runner_results.URL
+              ? rawdata.runnerResults.URL
               : res.Labels.split(" -_- ")?.[1]) || "No URL",
         },
       },
@@ -652,7 +652,7 @@ function myRound(v, digits = 2) {
       let res = data.results[index];
       
       let rawdata = res;
-      let datas = res.runner_results;
+      let datas = res.runnerResults;
     
       let tmpData =
         typeof datas !== "undefined" ? datas : {};
@@ -703,7 +703,7 @@ window.addEventListener('load',function(){
       return response.json();
     }).then(function(data) {
       let res = data.results[index];
-      let datas = res.runner_results;
+      let datas = res.runnerResults;
     
       
       document.getElementById(appendToId).innerHTML = tableRowCreator(datas.kubernetes.nodes[0], "Environment Details");
@@ -725,7 +725,7 @@ window.addEventListener('load',function(){
       let res = data.results[index];
       
       let rawdata = res;
-      let datas = res.runner_results;
+      let datas = res.runnerResults;
     
       let tmpData =
         typeof datas !== "undefined" ? datas : {};
