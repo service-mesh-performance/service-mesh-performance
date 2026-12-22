@@ -186,9 +186,9 @@ fetch(`https://cloud.meshery.io/api/performance/smp/profiles?page=${currentPage-
   let content = " "
   let perfoProfileNo = 0;
   for(let i = 0;i<data.profiles.length;i++){
-      let parse_test_type = data.profiles[i].name.split("-")[2]
+      let profileName = data.profiles[i].name.replace(/^smp-/, "")
+      let parse_test_type = profileName.split("-")[2]
       if(parse_test_type==test_type){
-        let profileName = data.profiles[i].name;
       let title;
       let profileNameArray= profileName.split(".")[0].split("-")
       let servMesh = profileNameArray[0]== 'osm'? 'OSM': profileNameArray[0][0].toUpperCase()+profileNameArray[0].slice(1);
