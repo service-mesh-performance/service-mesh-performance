@@ -39,7 +39,7 @@
 		$(document).ready(function() {
 			$.get("https://cloud.layer5.io/api/performance/results/total", function(data, status) {
 				var testresults = JSON.parse(data);
-				document.getElementById("testresults").innerHTML = "&nbsp;"+numberWithCommas(testresults.total_runs)+"&nbsp;";
+				document.getElementById("testresults").innerHTML = "&nbsp;"+numberWithCommas(testresults.totalRuns)+"&nbsp;";
 			});
 		});
 	  </script>
