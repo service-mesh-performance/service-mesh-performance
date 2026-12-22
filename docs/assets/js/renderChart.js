@@ -632,6 +632,12 @@ function myRound(v, digits = 2) {
     }
   }
   
+  // Hash is <profileId>#<row on that page>#<page>, as linked from table.js
+  function resultsUrl(profileId) {
+    const page = parseInt(window.location.hash.split("#")[3]) || 1
+    return `https://cloud.meshery.io/api/performance/smp/profiles/${profileId}/results?page=${page - 1}`
+  }
+  
   function renderSelectedChart() {
   
     let URL = window.location.hash.substring(1)
@@ -642,7 +648,7 @@ function myRound(v, digits = 2) {
   
     let cardTitle = document.getElementById("card-title")
   
-    fetch(`https://cloud.layer5.io/api/performance/smp/profiles/${profileId}/results`, { 
+    fetch(resultsUrl(profileId), { 
       method: "GET"
     }).then(function(response) {
       return response.json();
@@ -697,7 +703,7 @@ window.addEventListener('load',function(){
       let profileId = URL.slice(0,36)
       let index = parseInt(URL.slice(37))
   
-    fetch(`https://cloud.layer5.io/api/performance/smp/profiles/${profileId}/results`, { 
+    fetch(resultsUrl(profileId), { 
       method: "GET"
     }).then(function(response) {
       return response.json();
@@ -717,7 +723,7 @@ window.addEventListener('load',function(){
       let profileId = URL.slice(0,36)
       let index = parseInt(URL.slice(37))
   
-    fetch(`https://meshery.layer5.io/api/performance/smp/profiles/${profileId}/results`, { 
+    fetch(resultsUrl(profileId), { 
       method: "GET"
     }).then(function(response) {
       return response.json();
