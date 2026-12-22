@@ -17,11 +17,7 @@ if(window.location.hash == "" )
 }
 
 let URL = window.location.href
-let currentPage = parseInt(URL.slice(-1))
-
-if(currentPage==="t"){
-  currentPage = 1;
-}
+let currentPage = parseInt(URL.split("#page=")[1]) || 1
 function reloadFunction(page,status){
   if(status=="start")
   window.location.replace(`${location.origin}${withBasePath(`/dashboard/${test_type}`)}#page=${page}`)
@@ -175,7 +171,7 @@ fetch(`https://cloud.meshery.io/api/performance/smp/profiles?page=${currentPage-
             
         `
     }
-    let numberOfPages = Math.ceil(total_item/10);
+    let numberOfPages = Math.ceil(data.totalCount/10);
 
     document.getElementById('paginations').innerHTML = createPagination(numberOfPages, currentPage);
 
@@ -243,7 +239,7 @@ fetch(`https://cloud.meshery.io/api/performance/smp/profiles?page=${currentPage-
           
       `
   }
-  let numberOfPages = Math.ceil(total_item/10);
+  let numberOfPages = Math.ceil(data.totalCount/10);
 
   document.getElementById('paginations').innerHTML = createPagination(numberOfPages, currentPage);
 
