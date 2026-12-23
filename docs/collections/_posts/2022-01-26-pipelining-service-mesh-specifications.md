@@ -27,7 +27,7 @@ But how do we use these actions? What do they offer? Let’s find out!
 
 #### Service Mesh Interface Conformance GitHub Action
 
-Conformance of SMI specifications is defined as a series of test assertions. These test assertions are categorised by SMI specification (of which, there are currently four specifications) and comprise the complete suite of SMI conformance tests. Conformance requirements will change appropriately as each new version of the SMI spec is released. Refer to Meshery's documentation for details of how <a href="https://docs.meshery.io/functionality/service-mesh-interface">Meshery performs SMI conformance.</a>
+Conformance of SMI specifications is defined as a series of test assertions. These test assertions are categorised by SMI specification (of which, there are currently four specifications) and comprise the complete suite of SMI conformance tests. Conformance requirements will change appropriately as each new version of the SMI spec is released. Refer to Meshery's documentation for details of how Meshery performs SMI conformance.
 
 **Using Meshery's SMI Conformance GitHub Action** 
 
@@ -104,7 +104,7 @@ You can download a token from Meshery and add it as a GitHub secret (in the exam
 <img width="90%" src="{{ '/assets/img/blogs/smi-conformance-result.png' | relative_url }}" alt="smi conformance dashboard">
 </div>
 
-Participating service mesh projects can also <a href="https://docs.meshery.io/functionality/service-mesh-interface#reporting-conformance">automatically report their conformance test results</a> to the <a href="https://meshery.io/service-mesh-interface">SMI Conformance dashboard</a>
+Participating service mesh projects can also automatically report their conformance test results to the <a href="https://meshery.io/service-mesh-interface">SMI Conformance dashboard</a>
 
 #### Service Mesh Performance GitHub Action
 
@@ -176,7 +176,7 @@ See this sample GitHub workflow (<a href="https://github.com/layer5io/meshery-sm
 <img width="90%" src="{{ '/assets/img/blogs/service-mesh-performance-profile-test-results.png' | relative_url }}" alt="performance management dashboard">
 </div>
 
-The results from the tests are updated on the Performance Management dashboard in Meshery. To learn more about interpreting the test results, check out <a href="https://docs.meshery.io/guides/interpreting-performance-test-results">this guide</a>. You can always checkout the <a href="https://docs.meshery.io/guides">Meshery User Guides</a> to dive deep into these features.
+The results from the tests are updated on the Performance Management dashboard in Meshery. To learn more about interpreting the test results, check out <a href="https://docs.meshery.io/guides/performance-management/interpreting-performance-test-results">this guide</a>. You can always checkout the <a href="https://docs.meshery.io/guides">Meshery User Guides</a> to dive deep into these features.
 
 Stay meshy!
 
