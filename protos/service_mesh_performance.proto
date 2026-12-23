@@ -98,6 +98,9 @@ message PerformanceTestResult {
     double swap_free_mb = 2;
     double swap_used_mb = 3;
   }
+  CPU cpu = 12;
+  Memory memory = 13;
+  Swap swap = 14;
 }
 
 message ServiceMeshConfig {
@@ -185,6 +188,7 @@ message ServiceMeshConfig {
   string profile = 17;
   ServiceMesh mesh_type = 18;
   ApplicationMetadata application_metadata = 19;
+  EgressGateway egress_gateway = 20;
 }
 
 message EnvironmentConfig {
